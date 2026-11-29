@@ -1,74 +1,349 @@
-# Hi, I'm Christian Jay Lamadora 👋
-   
-   **Full-Stack & Web Developer · Computer Science Student (`CS '27`) · Taguig, Metro Manila**
+<div align="center">
 
-   I build reliable, user-centered web and mobile applications—moving between interface details and system architecture, shaping intuitive flows,
-   and writing maintainable code. Beyond web and mobile apps, I also build 2D and 3D games in Unity.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=c6f432&text=CHRISTIAN%20JAY&textBg=false&fontColor=0d0e0b&animation=fadeIn&desc=Full-Stack%20%7C%20Web%20%7C%20Mobile%20%7C%20Game%20Dev&descAlign=50&descAlignY=62&fontAlign=50&fontSize=85&fontAlignY=38&descSize=20" width="100%"/>
 
-   [![Open to
-   Internships](https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20Full--Time%20Roles-c6f432?style=for-the-badge&labelColor=0d0e
-   0b)](mailto:christianjaylamadora@gmail.com)
-   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com
-   /in/christian-jay-lamadora-a3745542a/)
-   [![Email](https://img.shields.io/badge/Email-christianjaylamadora%40gmail.com-ff3d9a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:c
-   hristianjaylamadora@gmail.com)
-   
-   </div>
-   
-   ---
+<br>
 
-   ### 🛠️ Tech Stack & Tools
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1300&color=c6f432&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Mobile+Developer+%C2%B7+CS+'27;Building+reliable%2C+user-centered+systems+end-to-end;Crafting+responsive+interfaces+and+robust+architectures;Game+Developer+%C2%B7+Musician+%26+Sound+Tech" />
 
-   <p align="left">
-     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-     <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-     <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-     <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-     <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-     <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
-     <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-     <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-     <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"
-     />
-     <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-     <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-     <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-   </p>
+<br><br>
 
-   ---
+<a href="mailto:christianjaylamadora@gmail.com">
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20ROLES-c6f432?style=for-the-badge&labelColor=0d0e0b&logoColor=0d0e0b" alt="Status: Open to Roles" />
+</a>
+<a href="https://www.linkedin.com/in/christian-jay-lamadora-a3745542a/">
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=c6f432" alt="LinkedIn" />
+</a>
+<a href="mailto:christianjaylamadora@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=c6f432" alt="Email" />
+</a>
+<a href="https://github.com/ichannnj">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</a>
 
-   ### 🚀 Featured Projects
+<br>
 
-   | Project | Focus | Stack |
-   | :--- | :--- | :--- |
-   | **Monk's Dream Jazz Bar POS** | Full-stack touchscreen POS, order routing & live inventory | `POS` · `Inventory` · `Real-time Chat` |
-   | **Eaglepoint Golf Course Operations** | Real-time 45-bay monitoring, bucket tracking & session sync | `React Native` · `Expo` · `NestJS` ·
-   `PostgreSQL` · `Prisma` |
-   | **Earthen Reverie** | Fast-paced 2D bullet hell game with custom combat & skill trees | `Unity` · `C#` · `Pixel Art` |
-   | **TicTapHold** | Interactive rhythm game with frame-accurate timing & original OST | `Game UI` · `Frontend` · `Music Production` |
-   | **BrainBurst AI Learning Platform** | AI-powered quiz generator & active-recall flashcard decks | `ASP.NET Core` · `C#` · `EF Core` ·
-   `OpenAI` |
-   | **Sargento Upholstery** | Responsive business web app with fabric swatch & quote workflow | `HTML` · `CSS` · `JavaScript` · `PHP` |
+</div>
 
-   ---
+<img src="https://capsule-render.vercel.app/api?type=rect&color=c6f432&height=4" width="100%"/>
 
-   ### 📊 GitHub Stats
+<div align="center">
 
-   <div align="center">
-     <img height="165"
-     src="https://github-readme-stats.vercel.app/api?username=ichannnj&show_icons=true&bg_color=0d0e0b&title_color=c6f432&icon_color=c6f432&text_
-     color=f3f0e6&border_color=262822" alt="Christian Jay's GitHub Stats" />
-     <img height="165"
-     src="https://github-readme-stats.vercel.app/api/top-langs/?username=ichannnj&layout=compact&bg_color=0d0e0b&title_color=c6f432&text_color=f3
-     f0e6&border_color=262822" alt="Top Languages" />
-   </div>
+# ABOUT ME
 
-   ---
+### CHRISTIAN JAY LAMADORA
 
-   ### 🎸 Beyond Code
+**Full-Stack & Web Developer · Computer Science Student (`CS '27`) · Taguig, Metro Manila**
 
-   - Performing and gigging with bands across various genres, with past experience as a sound tech
-   - Playing badminton when away from the desk or stage
+</div>
+
+<table align="center" width="100%" bgcolor="#0d0e0b" cellpadding="20">
+<tr>
+<td align="center">
+
+<font color="#f3f0e6" size="3">
+
+I build reliable, user-centered <font color="#c6f432"><b>web, mobile, and interactive applications</b></font>—moving seamlessly between intricate interface details and scalable system architecture. My work focuses on <b><code>intuitive UX flows</code></b>, <b><code>high-performance backends</code></b>, and <b><code>maintainable engineering standards</code></b>. Beyond full-stack development, I also design and program 2D/3D games in <font color="#c6f432"><b><code>Unity</code></b></font> and gig as a musician and live sound tech.
+
+</font>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=c6f432&height=4" width="100%"/>
+
+<div align="center">
+
+# APPLICATIONS & PROJECTS
+
+### FEATURED BUILDS
+
+</div>
+
+<table align="center" width="100%">
+<tr>
+
+<td align="center" width="50%" bgcolor="#0d0e0b">
+
+<font color="#c6f432">
+
+### Monk's Dream Jazz Bar POS
+
+</font>
+
+<font color="#f3f0e6">`FULL-STACK` · `OFFLINE-FIRST` · `REAL-TIME`</font>
+
+<font color="#c6f432">**Real-time touchscreen POS, kitchen order routing & live stock tracking.**</font>
+
+<font color="#f3f0e6">
+
+Engineered for fast-paced bar service with offline resilience, low-latency station routing, and split-bill workflows.
+
+</font>
+
+<br>
+
+<a href="https://github.com/ichannnj/Monk-s-Dream-Jazz-Bar-POS">
+<img src="https://img.shields.io/badge/EXPLORE-c6f432?style=for-the-badge&logo=github&logoColor=0d0e0b" alt="Explore Monk's Dream" />
+</a>
+
+<br><br>
+
+</td>
+
+<td align="center" width="50%" bgcolor="#131510">
+
+<font color="#c6f432">
+
+### Eaglepoint Golf Operations
+
+</font>
+
+<font color="#f3f0e6">`REACT NATIVE` · `NESTJS` · `POSTGRESQL`</font>
+
+<font color="#c6f432">**Comprehensive facility & bay management for golf course operations.**</font>
+
+<font color="#f3f0e6">
+
+Real-time 45-bay monitoring, automated bucket dispensing tracking, and synchronized session lifecycle management.
+
+</font>
+
+<br>
+
+<a href="https://github.com/ichannnj">
+<img src="https://img.shields.io/badge/EXPLORE-c6f432?style=for-the-badge&logo=github&logoColor=0d0e0b" alt="Explore EaglePoint" />
+</a>
+
+<br><br>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+<details>
+<summary><b>View More Projects</b></summary>
+
+<br>
+
+<table align="center" width="90%" cellpadding="10">
+
+<tr bgcolor="#0d0e0b">
+<td align="center" width="30%">
+<font color="#c6f432"><b>EARTHEN REVERIE</b></font>
+</td>
+<td>
+<font color="#f3f0e6">Fast-paced 2D bullet hell game with custom combat mechanics, enemy AI, and interactive skill trees.</font>
+</td>
+<td align="center">
+<font color="#c6f432"><code>Unity · C#</code></font>
+</td>
+</tr>
+
+<tr bgcolor="#131510">
+<td align="center" width="30%">
+<font color="#c6f432"><b>TICTAPHOLD</b></font>
+</td>
+<td>
+<font color="#f3f0e6">Interactive rhythm experience featuring frame-accurate note timing, responsive UI, and an original OST.</font>
+</td>
+<td align="center">
+<font color="#c6f432"><code>Game UI · Audio</code></font>
+</td>
+</tr>
+
+<tr bgcolor="#0d0e0b">
+<td align="center" width="30%">
+<font color="#c6f432"><b>BRAINBURST AI</b></font>
+</td>
+<td>
+<font color="#f3f0e6">AI-powered active-recall learning platform with automated quiz generation and adaptive flashcard decks.</font>
+</td>
+<td align="center">
+<font color="#c6f432"><code>ASP.NET · OpenAI</code></font>
+</td>
+</tr>
+
+<tr bgcolor="#131510">
+<td align="center" width="30%">
+<font color="#c6f432"><b>SARGENTO UPHOLSTERY</b></font>
+</td>
+<td>
+<font color="#f3f0e6">Commercial upholstery showcase and quotation platform with interactive swatch selection.</font>
+</td>
+<td align="center">
+<font color="#c6f432"><code>Web · Full-Stack</code></font>
+</td>
+</tr>
+
+</table>
+
+</details>
+
+</div>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=c6f432&height=4" width="100%"/>
+
+<div align="center">
+
+# TECH STACK
+
+### TOOLS I THINK, BUILD & DEPLOY WITH
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=ts,react,tailwind,nestjs,dotnet,postgres,supabase,cs,unity,androidstudio,java,py,figma,vercel,git,vscode&theme=dark" />
+
+<br><br>
+
+</div>
+
+<table align="center" width="90%" cellpadding="14">
+
+<tr>
+
+<td align="center" width="50%" bgcolor="#0d0e0b">
+
+<font color="#c6f432">
+
+### FRONTEND & MOBILE
+
+</font>
+
+<hr>
+
+<font color="#f3f0e6">
+
+`TypeScript` · `React` · `React Native`
+`Next.js` · `Tailwind CSS` · `Jetpack Compose`
+`State Management` · `Responsive UI / UX`
+
+</font>
+
+<br>
+
+</td>
+
+<td align="center" width="50%" bgcolor="#0d0e0b">
+
+<font color="#c6f432">
+
+### BACKEND & DATABASE
+
+</font>
+
+<hr>
+
+<font color="#f3f0e6">
+
+`NestJS` · `ASP.NET Core` · `Node.js`
+`PostgreSQL` · `Supabase` · `Prisma` · `EF Core`
+`REST APIs` · `WebSockets` · `Database Architecture`
+
+</font>
+
+<br>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center" width="50%" bgcolor="#0d0e0b">
+
+<font color="#c6f432">
+
+### GAME DEV & CORE LANGUAGES
+
+</font>
+
+<hr>
+
+<font color="#f3f0e6">
+
+`Unity Engine` · `C#` · `Python` · `Java`
+`2D/3D Gameplay Programming`
+`Game Physics` · `Systems Design`
+
+</font>
+
+<br>
+
+</td>
+
+<td align="center" width="50%" bgcolor="#0d0e0b">
+
+<font color="#c6f432">
+
+### TOOLING & CREATIVE
+
+</font>
+
+<hr>
+
+<font color="#f3f0e6">
+
+`Git & GitHub` · `VS Code` · `Android Studio`
+`Figma` · `Vercel` · `Docker`
+`Live Sound Engineering` · `Music Production`
+
+</font>
+
+<br>
+
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=c6f432&height=4" width="100%"/>
+
+<div align="center">
+
+# GITHUB ANALYTICS
+
+### ACTIVITY & LANGUAGE BREAKDOWN
+
+<br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ichannnj&show_icons=true&bg_color=0d0e0b&title_color=c6f432&icon_color=c6f432&text_color=f3f0e6&border_color=262822" alt="Christian Jay's GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ichannnj&layout=compact&bg_color=0d0e0b&title_color=c6f432&text_color=f3f0e6&border_color=262822" alt="Top Languages" />
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/christian-jay-lamadora-a3745542a/">
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=c6f432" alt="LinkedIn" />
+</a>
+<a href="mailto:christianjaylamadora@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=c6f432" alt="Email" />
+</a>
+<a href="https://github.com/ichannnj">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=ichannnj&style=for-the-badge&color=c6f432&label=PROFILE+VIEWS&labelColor=0d0e0b" alt="Profile Views" />
+
+</div>
+
+<br>
+<br>
+
+<div align="right">
+<sub>Portfolio README.md · Updated 2026</sub>
+</div>
